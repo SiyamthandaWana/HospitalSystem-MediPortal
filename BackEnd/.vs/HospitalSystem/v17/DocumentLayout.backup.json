@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aviwe\\OneDrive\\Desktop\\HospitalSystem__MediPortal-main\\BackEnd\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BD20E265-66AA-1F66-8A0D-16E395D294E6}|HospitalSystem.csproj|c:\\users\\aviwe\\onedrive\\desktop\\hospitalsystem__mediportal-main\\backend\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD20E265-66AA-1F66-8A0D-16E395D294E6}|HospitalSystem.csproj|solutionrelative:controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD20E265-66AA-1F66-8A0D-16E395D294E6}|HospitalSystem.csproj|c:\\users\\aviwe\\onedrive\\desktop\\hospitalsystem__mediportal-main\\backend\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD20E265-66AA-1F66-8A0D-16E395D294E6}|HospitalSystem.csproj|solutionrelative:models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD20E265-66AA-1F66-8A0D-16E395D294E6}|HospitalSystem.csproj|c:\\users\\aviwe\\onedrive\\desktop\\hospitalsystem__mediportal-main\\backend\\models\\patientdto\\addpatientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD20E265-66AA-1F66-8A0D-16E395D294E6}|HospitalSystem.csproj|solutionrelative:models\\patientdto\\addpatientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD20E265-66AA-1F66-8A0D-16E395D294E6}|HospitalSystem.csproj|c:\\users\\aviwe\\onedrive\\desktop\\hospitalsystem__mediportal-main\\backend\\models\\patientdto\\updatepatientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD20E265-66AA-1F66-8A0D-16E395D294E6}|HospitalSystem.csproj|solutionrelative:models\\patientdto\\updatepatientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD20E265-66AA-1F66-8A0D-16E395D294E6}|HospitalSystem.csproj|c:\\users\\aviwe\\onedrive\\desktop\\hospitalsystem__mediportal-main\\backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BD20E265-66AA-1F66-8A0D-16E395D294E6}|HospitalSystem.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1375196669:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PatientController.cs",
+              "DocumentMoniker": "C:\\Users\\aviwe\\OneDrive\\Desktop\\HospitalSystem__MediPortal-main\\BackEnd\\Controllers\\PatientController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PatientController.cs",
+              "ToolTip": "C:\\Users\\aviwe\\OneDrive\\Desktop\\HospitalSystem__MediPortal-main\\BackEnd\\Controllers\\PatientController.cs",
+              "RelativeToolTip": "Controllers\\PatientController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAA8wCUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T11:25:06.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UpdatePatientDto.cs",
+              "DocumentMoniker": "C:\\Users\\aviwe\\OneDrive\\Desktop\\HospitalSystem__MediPortal-main\\BackEnd\\Models\\PatientDTO\\UpdatePatientDto.cs",
+              "RelativeDocumentMoniker": "Models\\PatientDTO\\UpdatePatientDto.cs",
+              "ToolTip": "C:\\Users\\aviwe\\OneDrive\\Desktop\\HospitalSystem__MediPortal-main\\BackEnd\\Models\\PatientDTO\\UpdatePatientDto.cs",
+              "RelativeToolTip": "Models\\PatientDTO\\UpdatePatientDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T11:24:51.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddPatientDto.cs",
+              "DocumentMoniker": "C:\\Users\\aviwe\\OneDrive\\Desktop\\HospitalSystem__MediPortal-main\\BackEnd\\Models\\PatientDTO\\AddPatientDto.cs",
+              "RelativeDocumentMoniker": "Models\\PatientDTO\\AddPatientDto.cs",
+              "ToolTip": "C:\\Users\\aviwe\\OneDrive\\Desktop\\HospitalSystem__MediPortal-main\\BackEnd\\Models\\PatientDTO\\AddPatientDto.cs",
+              "RelativeToolTip": "Models\\PatientDTO\\AddPatientDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAxwBAAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T11:24:24.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\Users\\aviwe\\OneDrive\\Desktop\\HospitalSystem__MediPortal-main\\BackEnd\\Models\\Patient.cs",
+              "RelativeDocumentMoniker": "Models\\Patient.cs",
+              "ToolTip": "C:\\Users\\aviwe\\OneDrive\\Desktop\\HospitalSystem__MediPortal-main\\BackEnd\\Models\\Patient.cs",
+              "RelativeToolTip": "Models\\Patient.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAAA8AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T11:22:57.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\aviwe\\OneDrive\\Desktop\\HospitalSystem__MediPortal-main\\BackEnd\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\aviwe\\OneDrive\\Desktop\\HospitalSystem__MediPortal-main\\BackEnd\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-27T11:01:10.138Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 82,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

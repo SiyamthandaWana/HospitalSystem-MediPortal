@@ -1,0 +1,165 @@
+/* --- BASE LAYOUT --- */
+.linkpage-container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  min-height: 100vh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #e0f2fe 0%, #f3e8ff 100%);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* --- BACKGROUND SHAPES --- */
+.shapes {
+  position: fixed; /* ensures full-page coverage */
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Circles */
+.circle {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.3;
+  animation: float 8s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.circle.blue {
+  background: #93c5fd;
+  width: 400px;
+  height: 400px;
+  top: 5%;
+  left: 10%;
+}
+
+.circle.purple {
+  background: #c4b5fd;
+  width: 400px;
+  height: 400px;
+  bottom: 10%;
+  right: 10%;
+  animation-delay: 2s;
+}
+
+/* Triangles */
+.triangle {
+  position: absolute;
+  width: 0;
+  height: 0;
+  border-left: 50px solid transparent;
+  border-right: 50px solid transparent;
+  opacity: 0.25;
+  animation: spin 20s linear infinite;
+  will-change: transform;
+}
+
+.triangle.blue {
+  border-bottom: 90px solid #60a5fa;
+  top: 35%;
+  left: 15%;
+}
+
+.triangle.purple {
+  border-bottom: 80px solid #a78bfa;
+  bottom: 15%;
+  right: 20%;
+  animation-duration: 30s;
+  animation-direction: reverse;
+}
+
+/* Wave pattern at bottom */
+.wave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 200%;
+  min-width: 1440px;
+  opacity: 0.1;
+  animation: wave 12s linear infinite;
+}
+
+/* --- CARD --- */
+.linkpage-card {
+  position: relative;
+  z-index: 10;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  width: 320px;
+  max-width: 90%;
+  text-align: center;
+}
+
+.linkpage-card h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.section {
+  margin-bottom: 30px;
+}
+
+.section h2 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0;
+  background-color: #e9f1fe;
+  color: #2f6efc;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: #cfe1fd;
+}
+
+/* --- ANIMATIONS --- */
+@keyframes float {
+  from { transform: translateY(0px); }
+  to { transform: translateY(25px); }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes wave {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 480px) {
+  .circle.blue,
+  .circle.purple {
+    width: 250px;
+    height: 250px;
+  }
+
+  .linkpage-card {
+    padding: 30px;
+    width: 85%;
+  }
+}
